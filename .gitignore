@@ -1,0 +1,20 @@
+# --- Environment ---
+# Ignore the virtual environment folder
+/venv/
+
+# Ignore the .env file which contains secret API keys
+.env
+
+# --- Python ---
+# Ignore Python's auto-generated cache files
+__pycache__/
+*.pyc
+
+# --- Vector Database ---
+# Ignore the ChromaDB data directory. This should be generated
+# by each user on their own machine after uploading a document.
+/vector_db/
+
+# --- VS Code ---
+# Ignore VS Code specific settings files
+.vscode/

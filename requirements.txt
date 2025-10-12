@@ -1,0 +1,54 @@
+# Core LangChain Framework
+langchain
+langgraph
+
+# Local LLM & Embeddings Integration (Ollama)
+langchain-community
+
+# --- Tools for the Agent ---
+
+# Search Tools 
+tavily-python
+duckduckgo-search
+ddgs
+
+# --- Frontend & Environment ---
+
+# Frontend Web Application
+streamlit
+
+# Environment Variable Management
+python-dotenv
+
+# --- Optional Packages ---
+
+# OpenAI Client (Needed if you switch back from Ollama or use OpenAI services)
+# openai
+langchain-ollama
+
+
+# --- Packages for Phase 2: RAG & API Backend ---
+
+# Backend API Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# RAG: Vector Database
+chromadb
+
+# RAG: Document Loading
+pypdf
+
+# RAG: Sentence Transformers for local embeddings
+langchain-huggingface
+sentence-transformers
+
+#The full ChromaDB client, required for the .reset() functionality
+chromadb
+
+#The LangChain wrapper for ChromaDB
+langchain-chroma
+
+#For the frontend to make HTTP requests to the backend
+requests
