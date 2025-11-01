@@ -12,6 +12,10 @@ tavily-python
 duckduckgo-search
 ddgs
 
+#For the Tavily web search tool
+langchain-tavily
+
+
 # --- Frontend & Environment ---
 
 # Frontend Web Application
